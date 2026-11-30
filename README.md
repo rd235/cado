@@ -64,8 +64,7 @@ Cado has been designed to work using the minimum set of capability required for 
 (following the principle of least privilege).
 ```
 $ ls -l /etc/cado.conf
--rw------- 1 root root 100 Jun 19 17:11 /etc/cado.conf
-```
+-rw-r----- 1 root _cado 171 Dec 12 10:02 //etc/cado.conf
 
 Cado itself is not a seuid executable, it uses the capability mechanism and it has an options to
 set its own capabilities. So after each change in the /etc/cado.conf, the capability set should be
